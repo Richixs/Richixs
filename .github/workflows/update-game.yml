@@ -13,9 +13,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: czl9707/gh-space-shooter@v1
         with:
           github-token: ${{ secrets.TOKEN }}
           output-path: 'assets/game.gif'
           strategy: 'random'
+
+      - name: Publish GIF to orphan output branch
+        env:
+          TOKEN: ${{ secrets.TOKEN }}
+        run: |
+          set -e
+          cp assets/game.gif /tmp/game.gif
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout --orphan temp-output
+          git reset -q
+          mkdir -p assets
+          cp /tmp/game.gif assets/game.gif
+
+          git add assets/game.gif
+          git commit -m "Update Space Shooter GIF"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/output

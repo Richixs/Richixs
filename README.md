@@ -13,9 +13,9 @@
 - ✉️ Email: <a href="mailto:ricardo@richixs.dev" target="_blank" rel="noopener noreferrer">ricardo@richixs.dev</a>
 - 💼 LinkedIn: <a href="https://www.linkedin.com/in/richixs" target="_blank" rel="noopener noreferrer">richixs</a>
 - 🎥 YouTube: <a href="https://www.youtube.com/@richixs-dev" target="_blank" rel="noopener noreferrer">Richixs</a>
-- 🎮 Twitch: <a href="https://www.twitch.tv/rcrichixs" target="_blank" rel="noopener noreferrer">rcrichixs</a>
+- 🎮 Twitch: <a href="https://www.twitch.tv/richixs_dev" target="_blank" rel="noopener noreferrer">richixs_dev</a>
 - 📸 Instagram: <a href="https://www.instagram.com/cricky598" target="_blank" rel="noopener noreferrer">@cricky598</a>
 
 <p align="center">
-	<a href="https://www.richixs.dev" target="_blank" rel="noopener noreferrer"><img src="./assets/game.gif" alt="My GitHub Game" /></a>
+	<a href="https://www.richixs.dev" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/Richixs/Richixs/output/assets/game.gif" alt="My GitHub Game" /></a>
 </p>
