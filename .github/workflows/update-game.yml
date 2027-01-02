@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          token: ${{ secrets.TOKEN }}
 
       - uses: czl9707/gh-space-shooter@v1
         with:
@@ -28,6 +28,8 @@ jobs:
         run: |
           set -e
           cp assets/game.gif /tmp/game.gif
+
+          git reset --soft HEAD~1 || true
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
